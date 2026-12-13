@@ -1,8 +1,8 @@
 {
   "Solution_2000_3000": {
-    "latest_version": "v2.1.3.0",
-    "filename": "sol_2.1.3.0.update",
-    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.0/sol_2.1.3.0.update",
+    "latest_version": "v2.2.1",
+    "filename": "sol_2.2.1.2.update",
+    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/sol_2.2.1.2.update",
     "release_notes_url": ""
   },
   "Solution_2100_3100": {
@@ -11,7 +11,13 @@
     "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/sol31_1100.update",
     "release_notes_url": ""
   },
-  "Solution_4000_4100": {
+  "Solution_4000": {
+    "latest_version": "v1.1.1",
+    "filename": "sol4_1110.update",
+    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/sol4_1110.update",
+    "release_notes_url": ""
+  },
+  "Solution_4100": {
     "latest_version": "v1.1.0",
     "filename": "sol41_1100.update",
     "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/sol41_1100.update",
@@ -42,3 +48,4 @@
     "release_notes_url": ""
   }
 }
+
