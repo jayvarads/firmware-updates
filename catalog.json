@@ -42,10 +42,10 @@
     "release_notes_url": ""
   },
   "Module_B426_M": {
-    "latest_version": "v3.15.232",
-    "filename": "B426M_3.15.232.kfw",
-    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.0/B426M_3.15.232.kfw",
-    "sha256": "08f734e123dca5af660ed16e3e374452086cd357b0ef87ec42d01019ebdd1b65",
+    "latest_version": "v3.16.202",
+    "filename": "B426M_3.16.202.kfw",
+    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/B426M_3.16.202.kfw",
+    "sha256": "b5f8c3f095bbb7ab86d5b901daeedc138013d9a266901adcb1bf7f090355e7e2",
     "release_notes_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/RLN_B426-M_F01U389755_06.pdf"
   },
   "Module_B428_M": {
