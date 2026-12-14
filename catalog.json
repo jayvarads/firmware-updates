@@ -28,18 +28,18 @@
     "release_notes_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/RLN_Solution4100_V01.pdf"
   },
   "B_Series": {
-    "latest_version": "v3.15.110",
-    "filename": "B3512_B4512_B5512_B6512_3.15.110.fwr",
-    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.0/B3512_B4512_B5512_B6512_3.15.110.fwr",
-    "sha256": "0b24a2ee3102574883b28926c9e41450919fa6c7e93f73af701e93d44cd9d7f4",
-    "release_notes_url": ""
+    "latest_version": "v3.15.116",
+    "filename": "B3512_B4512_B5512_B6512_3.15.116.fwr",
+    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/B3512_B4512_B5512_B6512_3.15.116.fwr",
+    "sha256": "e6e833207541268e4c002a3391dec160bbd9d3827eb828fcdcd8f287dfab3fc4",
+    "release_notes_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/BDL_RLN_B6512-B5512-B4512-B3512_F.01U.431.871_3_enUS.pdf"
   },
   "G_Series": {
-    "latest_version": "v3.15.110",
-    "filename": "B8512_B9512_3.15.110.fwr",
-    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.0/B8512_B9512_3.15.110.fwr",
-    "sha256": "86cb3c9c3ea76f21d243b58a1f6557febd3d80c35437fdff7c853702d8c3ee93",
-    "release_notes_url": ""
+    "latest_version": "v3.15.116",
+    "filename": "B8512_B9512_3.15.116.fwr",
+    "download_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/B8512_B9512_3.15.116.fwr",
+    "sha256": "6de1f12719338ef00597986f18ee3062c7c5957d15ecf53fbec7bfd8c498afe9",
+    "release_notes_url": "https://github.com/jayvarads/firmware-updates/releases/download/1.1/BDL_RLN_B9512G_B8512G_F.01U.427.196_3_enUS.pdf"
   },
   "Module_B426_M": {
     "latest_version": "v3.16.202",
